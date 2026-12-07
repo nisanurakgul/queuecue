@@ -27,7 +27,7 @@ Open [http://localhost:4173](http://localhost:4173). You can also override the p
 
 ## Screenshots and demo
 
-See [`screenshots/queuecue-desktop.png`](screenshots/queuecue-desktop.png) for the running app. The screenshot is captured from the local demo. No demo video has been recorded.
+No screenshot or demo video is included yet. The browser preview could not reach the isolated local server in this session, so I have not presented a mockup as a captured running app.
 
 ## Assignment evaluation
 
