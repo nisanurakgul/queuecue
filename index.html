@@ -1,0 +1,18 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#f6f5f2"><meta name="description" content="A tiny decision layer for your YouTube Watch Later queue.">
+  <title>QueueCue — Your next watch, decided.</title><link rel="stylesheet" href="/styles.css">
+</head>
+<body>
+  <header class="topbar"><a class="brand" href="#" aria-label="QueueCue home"><span class="brand-mark">q</span>queuecue</a><div class="top-right"><span class="live-dot"></span><span>YOUR WATCH LATER, WITH A REFLEX</span><div class="avatar">N</div></div></header>
+  <main>
+    <section class="hero"><div class="hero-copy"><p class="eyebrow"><span>01</span> &nbsp; THE DECISION LAYER FOR YOUTUBE</p><h1>Too many tabs.<br><em>One good next.</em></h1><p class="intro">Your Watch Later list has the answer. We just help you find it before the scroll takes over.</p><div class="signal"><span class="pulse"></span> <span id="signalText">Reading your mood</span><span class="signal-time">· &nbsp;0.02s</span></div></div><div class="hero-art" aria-hidden="true"><div class="orbit orbit-one"></div><div class="orbit orbit-two"></div><div class="sun"></div><div class="art-word">NEXT<br><span>UP</span></div><div class="art-note">LESS SCROLL<br>MORE SOUL ↗</div><div class="art-sticker">✳</div></div></section>
+    <section class="decision-section"><div class="section-heading"><div><p class="eyebrow"><span>02</span> &nbsp; GIVE US A HINT</p><h2>What sounds right?</h2></div><button id="resetBtn" class="reset">↻ <span>Start over</span></button></div>
+      <div class="moods" role="group" aria-label="Choose a viewing mood"><button class="mood active" data-intent="surprise"><span>✳</span> Surprise me</button><button class="mood" data-intent="learn"><span>⌁</span> Learn something</button><button class="mood" data-intent="relax"><span>☁</span> Switch off</button><button class="mood" data-intent="quick"><span>◷</span> Keep it short</button><button class="mood" data-intent="creative"><span>✷</span> Get inspired</button></div>
+      <div class="workspace"><div class="queue-panel"><div class="queue-head"><div><p class="eyebrow">YOUR QUEUE <span class="queue-count">06</span></p><h3>Saved for later</h3></div><button class="sort-btn">↕ &nbsp; Recently saved</button></div><div id="queueList" class="queue-list"></div><div class="queue-footer"><span><i></i> 6 videos waiting</span><span>Sample YouTube queue ↗</span></div></div>
+        <aside class="pick-panel"><div class="pick-top"><span class="pick-label"><span class="spark">✳</span> THE REFLEX PICK</span><span class="timer">0.02s</span></div><div id="pickResult" class="pick-result"></div><button id="playBtn" class="play-btn">Play this next <span>↗</span></button><button id="anotherBtn" class="another-btn">Not feeling it? Pick another <span>↻</span></button><div class="why"><span class="why-mark">i</span><p id="whyText">Choose a mood and we’ll find your next watch.</p></div><div class="tiny-note">A small decision layer. No new content, no black box.</div></aside></div>
+    </section><footer><span>QUEUECUE © 2026</span><span>MADE FOR THE MOMENT YOU CAN’T PICK</span><span>NOT AFFILIATED WITH YOUTUBE</span></footer>
+  </main><script type="module" src="/app.js"></script>
+</body></html>
