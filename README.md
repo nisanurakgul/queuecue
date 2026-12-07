@@ -55,4 +55,4 @@ OpenAI Codex assisted with research framing, implementation, and documentation. 
 
 ## Productization status
 
-The project includes a static Vercel configuration (`vercel.json`) that publishes only `public/`. A public live URL and public GitHub repository have not yet been created. GitHub/Vercel publishing requires a connected account or authenticated CLI. The app is not affiliated with YouTube; real account integration would require a separate OAuth/API implementation and user authorization.
+The public source repository is [github.com/nisanurakgul/queuecue](https://github.com/nisanurakgul/queuecue). The project includes a static Vercel configuration (`vercel.json`) that skips the build command and publishes only `public/`. A live Vercel URL has not yet been confirmed. The app is not affiliated with YouTube; real account integration would require a separate OAuth/API implementation and user authorization.
